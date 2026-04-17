@@ -1,4 +1,6 @@
-# Claude Apify Radars
+# Claude Apify Radars 📡
+
+![Radar Octopus Banner](banner.png)
 
 Dwa skille do [Claude Code](https://docs.claude.com/en/docs/claude-code) do monitoringu ekosystemu AI na Facebooku i X/Twitterze. Scrapują, filtrują AI-em, generują raporty z content ideas.
 
