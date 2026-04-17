@@ -6,11 +6,15 @@ Dwa skille do [Claude Code](https://docs.claude.com/en/docs/claude-code) do moni
 
 ## Co to jest
 
+<img src="octopus-detective.jpg" alt="Octopus Detective" width="420" align="right" />
+
 **`/fb-groups`** — Monitor grup Facebook
 Scrapuje posty z wybranych grup FB, filtruje pod kątem Claude Code / AI automation, generuje raport z gotowymi content ideas i akcjami do podjęcia.
 
 **`/x-radar`** — Monitor profili X/Twitter
 Scrapuje tweety z kuracji profili (3-tier: Anthropic team / power users / influencers), filtruje AI-em, generuje intelligence briefing.
+
+Wyobraź sobie detektywa który 24/7 czyta za ciebie X i Facebook, wyciąga tylko to co istotne dla twojego projektu, i rano podaje raport z gotowymi akcjami. To jest właśnie to.
 
 Oba skille:
 - używają **Apify CLI** (taniej niż API, działa z Free plan)
@@ -30,7 +34,7 @@ Przy defaultach (20 postów FB, 60 tweetów X) jeden run to ~$0.10 dla FB i ~$0.
 
 - [Claude Code](https://docs.claude.com/en/docs/claude-code) (skille triggeruje Claude Code)
 - [Apify CLI](https://docs.apify.com/cli/) (`npm install -g apify-cli`)
-- Apify account (Free plan wystarczy na start) — [apify.com](https://apify.com)
+- Apify account (Free plan wystarczy na start) — [załóż konto przez mój link afiliacyjny](https://swiy.co/apifyrobert) (wspierasz dalszy rozwój tych skilli)
 - Python 3 (do atomic writes `seen.json`)
 
 ## Setup
@@ -55,7 +59,7 @@ npm install -g apify-cli
 
 ### 3. Ustaw token Apify
 
-Pobierz token z [Apify Console](https://console.apify.com/account/integrations), potem:
+Po założeniu konta ([link afiliacyjny](https://swiy.co/apifyrobert)), pobierz token z [Apify Console](https://console.apify.com/account/integrations), potem:
 
 ```bash
 # Dodaj do ~/.zshrc lub ~/.bashrc
