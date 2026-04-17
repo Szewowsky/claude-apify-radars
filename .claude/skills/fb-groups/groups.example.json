@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "updated": "2026-04-17",
+  "actor": "apify/facebook-groups-scraper",
+  "cost_per_1k_posts": 5.00,
+  "defaults": {
+    "resultsLimit": 20,
+    "viewOption": "CHRONOLOGICAL"
+  },
+  "groups": [
+    {
+      "url": "https://www.facebook.com/groups/REPLACE_WITH_GROUP_ID",
+      "name": "Nazwa Twojej Grupy",
+      "category": "core"
+    },
+    {
+      "url": "https://www.facebook.com/groups/REPLACE_WITH_GROUP_ID",
+      "name": "Kolejna Grupa",
+      "category": "adjacent"
+    }
+  ],
+  "strict_topics": [
+    "claude code",
+    "CLAUDE.md",
+    "claude hooks",
+    "sub-agents",
+    "MCP",
+    "model context protocol",
+    "claude desktop",
+    "claude skills",
+    "claude code CLI"
+  ],
+  "adjacent_topics": [
+    "anthropic",
+    "claude",
+    "AI coding",
+    "vibe coding",
+    "agentic coding",
+    "cursor",
+    "windsurf",
+    "copilot",
+    "AI agent",
+    "prompt engineering",
+    "n8n",
+    "make.com",
+    "zapier",
+    "automatyzacja"
+  ]
+}

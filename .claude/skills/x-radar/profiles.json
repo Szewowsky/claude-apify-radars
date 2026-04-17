@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "updated": "2026-03-24",
+  "actor": "kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest",
+  "cost_per_1k_tweets": 0.25,
+  "tiers": {
+    "1-anthropic": {
+      "label": "Anthropic Team",
+      "priority": "high",
+      "maxItems_weekday": 60,
+      "maxItems_monday": 180,
+      "profiles": [
+        {"handle": "bcherny", "name": "Boris Cherny", "role": "Claude Code creator"},
+        {"handle": "_catwu", "name": "Cat Wu", "role": "Head of Product, Claude Code"},
+        {"handle": "adocomplete", "name": "Ado Kukic", "role": "DevRel Anthropic"},
+        {"handle": "alexalbert__", "name": "Alex Albert", "role": "Head of DevRel Anthropic"},
+        {"handle": "barry_zyj", "name": "Barry Zhang", "role": "Research Engineer Anthropic"},
+        {"handle": "trq212", "name": "Tariq", "role": "Anthropic engineer, Computer Use, Figma MCP"}
+      ]
+    },
+    "2-power-users": {
+      "label": "Power Users",
+      "priority": "medium",
+      "maxItems_weekday": 100,
+      "maxItems_monday": 300,
+      "profiles": [
+        {"handle": "simonw", "name": "Simon Willison", "role": "Datasette, AI tools researcher"},
+        {"handle": "mckaywrigley", "name": "McKay Wrigley", "role": "Takeoff AI, AgentShare"},
+        {"handle": "indydevdan", "name": "IndyDevDan", "role": "Multi-agent builder, YouTube"},
+        {"handle": "ykdojo", "name": "YK Dojo", "role": "CS Dojo, Agentic Coding newsletter"},
+        {"handle": "steipete", "name": "Peter Steinberger", "role": "PSPDFKit founder, agentic engineering"},
+        {"handle": "craftzdog", "name": "Takuya Matsuyama", "role": "Inkdrop, devaslife YouTube"},
+        {"handle": "Hesamation", "name": "Hesam", "role": "AI automation, Agent Teams"}
+      ]
+    },
+    "3-influencers": {
+      "label": "Influencers",
+      "priority": "low",
+      "maxItems_weekday": 60,
+      "maxItems_monday": 180,
+      "profiles": [
+        {"handle": "karpathy", "name": "Andrej Karpathy", "role": "Ex-Tesla AI, vibe coding creator"},
+        {"handle": "lennysan", "name": "Lenny Rachitsky", "role": "Product newsletter, non-dev perspective"},
+        {"handle": "GergelyOrosz", "name": "Gergely Orosz", "role": "The Pragmatic Engineer"},
+        {"handle": "swyx", "name": "Shawn Wang", "role": "Latent Space, AI Engineer Summit"}
+      ]
+    }
+  },
+  "strict_topics": [
+    "claude code", "CLAUDE.md", "claude hooks", "sub-agents",
+    "MCP", "model context protocol", "claude desktop",
+    "claude cowork", "dispatch", "agent teams", "claude skills",
+    "claude code CLI", "claude artifacts"
+  ],
+  "adjacent_topics": [
+    "anthropic", "claude", "AI coding", "vibe coding",
+    "agentic coding", "cursor", "windsurf", "copilot",
+    "AI automation", "AI agent", "prompt engineering",
+    "computer use", "agentic software"
+  ]
+}
