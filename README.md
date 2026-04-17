@@ -1,20 +1,18 @@
 # Claude Apify Radars 📡
 
-![Radar Octopus Banner](banner.png)
+![Octopus Detective](octopus-detective.jpg)
 
 Dwa skille do [Claude Code](https://docs.claude.com/en/docs/claude-code) do monitoringu ekosystemu AI na Facebooku i X/Twitterze. Scrapują, filtrują AI-em, generują raporty z content ideas.
 
-## Co to jest
+Wyobraź sobie detektywa który 24/7 czyta za ciebie X i Facebook, wyciąga tylko to co istotne dla twojego projektu, i rano podaje raport z gotowymi akcjami. To jest właśnie to.
 
-<img src="octopus-detective.jpg" alt="Octopus Detective" width="420" align="right" />
+## Co to jest
 
 **`/fb-groups`** — Monitor grup Facebook
 Scrapuje posty z wybranych grup FB, filtruje pod kątem Claude Code / AI automation, generuje raport z gotowymi content ideas i akcjami do podjęcia.
 
 **`/x-radar`** — Monitor profili X/Twitter
 Scrapuje tweety z kuracji profili (3-tier: Anthropic team / power users / influencers), filtruje AI-em, generuje intelligence briefing.
-
-Wyobraź sobie detektywa który 24/7 czyta za ciebie X i Facebook, wyciąga tylko to co istotne dla twojego projektu, i rano podaje raport z gotowymi akcjami. To jest właśnie to.
 
 Oba skille:
 - używają **Apify CLI** (taniej niż API, działa z Free plan)
