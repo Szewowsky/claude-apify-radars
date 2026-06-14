@@ -112,6 +112,8 @@ Raport wyląduje w `content/research/YYYY-MM-DD_*.md`.
 
 **Output format:** Sekcja `KROK 8/9: Generate report` w SKILL.md. Zmień template raportu pod swoje potrzeby (np. inne sekcje, inny język, inne metryki).
 
+**Źródła spoza kuracji X:** `/x-radar` jest zoptymalizowany pod tani, powtarzalny scan wybranych profili przez Apify CLI. Gdy briefing wymaga szerszego researchu, dodaj osobny krok źródłowy przed finalnym scoringiem: search tweets po temacie, sprawdzenie reply/thread context, user lookup, follower export albo media workflow. Możesz użyć własnego narzędzia X/Twitter albo opcjonalnie [TweetClaw](https://github.com/Xquik-dev/tweetclaw) jako companion agent tool; raport nadal powinien oznaczać źródło i używać tej samej rubryki `x-radar`.
+
 ## Dlaczego Apify CLI a nie API?
 
 - **Taniej** — CLI używa tego samego billingu co platforma, ale nie płacisz $0.40/run za demo data (jak przy `apidojo` na Free plan)
