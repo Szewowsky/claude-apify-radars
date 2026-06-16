@@ -14,6 +14,7 @@ Scrapuje tweety z wybranych profili (Anthropic team + power userzy + influencerz
 2. Export token: `export APIFY_API_TOKEN="your_token"` (dodaj do `~/.zshrc`)
 3. Login: `apify login --token $APIFY_API_TOKEN`
 4. Edytuj `.claude/skills/x-radar/profiles.json` — dodaj/usuń profile pod swoje potrzeby
+5. Opcjonalnie: ustaw `XQUIK_API_KEY` i użyj `node scripts/xquik-x-radar.mjs` jako alternatywnego źródła Xquik
 
 ## Użycie
 
@@ -31,6 +32,7 @@ Scrapuje tweety z wybranych profili (Anthropic team + power userzy + influencerz
 - **Dedup DB:** `.claude/skills/x-radar/seen.json` (zarządzany automatycznie)
 - **Auth:** `apify login` (jednorazowo) lub env var `APIFY_API_TOKEN`
 - **Actor:** `kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest` ($0.25/1K tweets, działa na Free plan)
+- **Optional Xquik source:** `XQUIK_API_KEY` + `node scripts/xquik-x-radar.mjs [days] [tier|all] [topic]`
 - **UWAGA:** NIGDY nie używaj actorów `apidojo` (tweet-scraper, twitter-scraper-lite) — kasują $0.40/run nawet za demo data na Free plan.
 
 ## Workflow
@@ -109,6 +111,35 @@ apify datasets get-items DATASET_ID --format json > /tmp/x-radar-tierX.json
 - Actor fail → retry 1x, skip tier on second fail
 - Pusty dataset → zanotuj w raporcie, kontynuuj
 - Auth expired → `apify login --token $APIFY_API_TOKEN`
+
+**Alternatywne źródło Xquik (opcjonalne):**
+
+```bash
+export XQUIK_API_KEY="your_key_here"
+node scripts/xquik-x-radar.mjs 3 tier1 "claude hooks" > /tmp/x-radar-xquik.json
+```
+
+Helper czyta `.claude/skills/x-radar/profiles.json`, buduje te same query `from:user OR from:user since:YYYY-MM-DD`, wywołuje `GET /api/v1/x/tweets/search`, i zwraca JSON:
+
+```json
+{
+  "source": "xquik",
+  "days": 3,
+  "topic": "claude hooks",
+  "tiers": [
+    {
+      "tier": "1-anthropic",
+      "query": "(from:user1 OR from:user2) since:2026-06-13 \"claude hooks\"",
+      "has_more": false,
+      "next_cursor": "",
+      "tweets": []
+    }
+  ],
+  "tweets": []
+}
+```
+
+Po użyciu Xquik kontynuuj od normalizacji w KROK 5. Pola tweetów są mapowane do tego samego kształtu co dane z głównego workflow, a `source: "xquik"` pozwala oznaczyć źródło w raporcie lub debug logu.
 
 **Verified response fields (actor: kaitoeasyapi):**
 

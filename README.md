@@ -79,6 +79,17 @@ cp .claude/skills/fb-groups/groups.example.json .claude/skills/fb-groups/groups.
 
 **x-radar** — `profiles.json` ma przykładową kurację profili z ekosystemu Claude Code (Boris Cherny, Cat Wu, Simon Willison, Karpathy i inni). Możesz zostawić jak jest albo edytować pod siebie.
 
+### Optional: Xquik source for x-radar
+
+If you have a Xquik API key, you can fetch the same profile tiers through Xquik without changing the default workflow:
+
+```bash
+export XQUIK_API_KEY="your_key_here"
+node scripts/xquik-x-radar.mjs 3 tier1 "claude hooks" > /tmp/x-radar-xquik.json
+```
+
+The helper reads `.claude/skills/x-radar/profiles.json`, queries `GET /api/v1/x/tweets/search`, and outputs normalized tweet JSON for the existing dedup, filtering, and report steps.
+
 ### 5. Użyj
 
 W Claude Code:
